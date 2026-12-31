@@ -1,0 +1,10 @@
+LOUIS CITY (versión 0.2)
+
+Compilar:
+1. Extrae el ZIP y sube TODO lo de la carpeta LouisCity a un repositorio de GitHub (incluida la carpeta .github).
+2. Entra en Actions > APK y espera a que termine.
+3. Descarga "LouisCity-apk", extráelo e instala app-debug.apk.
+Si una versión nueva no instala encima de la anterior, desinstala la anterior.
+
+Controles: mitad izquierda = joystick; mitad derecha = girar cámara;
+botón Subir / Bajar junto al carro; botón Atrás = menú de gráficos.
